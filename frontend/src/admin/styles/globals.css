@@ -1,0 +1,287 @@
+@custom-variant dark (&:is(.dark *));
+
+:root {
+  --font-size: 16px;
+  
+  /* Material Design 3 Color System - Purple-Blue Gradient Theme */
+  --md-sys-color-primary: #7C3AED;
+  --md-sys-color-on-primary: #FFFFFF;
+  --md-sys-color-primary-container: #EDE9FE;
+  --md-sys-color-on-primary-container: #5B21B6;
+  
+  --md-sys-color-secondary: #06B6D4;
+  --md-sys-color-on-secondary: #FFFFFF;
+  --md-sys-color-secondary-container: #CFFAFE;
+  --md-sys-color-on-secondary-container: #0E7490;
+  
+  --md-sys-color-tertiary: #EC4899;
+  --md-sys-color-on-tertiary: #FFFFFF;
+  --md-sys-color-tertiary-container: #FCE7F3;
+  --md-sys-color-on-tertiary-container: #BE185D;
+  
+  --md-sys-color-error: #F43F5E;
+  --md-sys-color-on-error: #FFFFFF;
+  --md-sys-color-error-container: #FEE2E2;
+  --md-sys-color-on-error-container: #BE123C;
+  
+  --md-sys-color-background: linear-gradient(135deg, #FEFEFE 0%, #F0F9FF 50%, #FDF2F8 100%);
+  --md-sys-color-on-background: #1E293B;
+  
+  --md-sys-color-surface: #FEFEFE;
+  --md-sys-color-on-surface: #1E293B;
+  --md-sys-color-surface-variant: #F1F5F9;
+  --md-sys-color-on-surface-variant: #64748B;
+  
+  --md-sys-color-outline: #CBD5E1;
+  --md-sys-color-outline-variant: #E2E8F0;
+  
+  --md-sys-color-surface-container-lowest: #FFFFFF;
+  --md-sys-color-surface-container-low: #FEFEFE;
+  --md-sys-color-surface-container: #F8FAFC;
+  --md-sys-color-surface-container-high: #F1F5F9;
+  --md-sys-color-surface-container-highest: #E8F0FA;
+  
+  /* Mapping to existing tokens */
+  --background: var(--md-sys-color-background);
+  --foreground: var(--md-sys-color-on-background);
+  --card: var(--md-sys-color-surface-container-low);
+  --card-foreground: var(--md-sys-color-on-surface);
+  --popover: var(--md-sys-color-surface-container);
+  --popover-foreground: var(--md-sys-color-on-surface);
+  --primary: var(--md-sys-color-primary);
+  --primary-foreground: var(--md-sys-color-on-primary);
+  --secondary: var(--md-sys-color-secondary-container);
+  --secondary-foreground: var(--md-sys-color-on-secondary-container);
+  --muted: var(--md-sys-color-surface-variant);
+  --muted-foreground: var(--md-sys-color-on-surface-variant);
+  --accent: var(--md-sys-color-secondary-container);
+  --accent-foreground: var(--md-sys-color-on-secondary-container);
+  --destructive: var(--md-sys-color-error);
+  --destructive-foreground: var(--md-sys-color-on-error);
+  --border: var(--md-sys-color-outline-variant);
+  --input: var(--md-sys-color-outline);
+  --input-background: var(--md-sys-color-surface-container-highest);
+  --switch-background: var(--md-sys-color-outline);
+  --ring: var(--md-sys-color-primary);
+  
+  --chart-1: oklch(0.646 0.222 41.116);
+  --chart-2: oklch(0.6 0.118 184.704);
+  --chart-3: oklch(0.398 0.07 227.392);
+  --chart-4: oklch(0.828 0.189 84.429);
+  --chart-5: oklch(0.769 0.188 70.08);
+  
+  /* Material Design 3 Shape System */
+  --radius: 0.75rem; /* 12px - MD3 Medium corner */
+  --radius-extra-small: 0.25rem; /* 4px */
+  --radius-small: 0.5rem; /* 8px */
+  --radius-medium: 0.75rem; /* 12px */
+  --radius-large: 1rem; /* 16px */
+  --radius-extra-large: 1.75rem; /* 28px */
+  
+  /* Elevation shadows - Soft Material You Style */
+  --elevation-1: 0px 1px 3px rgba(124, 58, 237, 0.08), 0px 1px 2px rgba(0, 0, 0, 0.04);
+  --elevation-2: 0px 2px 6px rgba(124, 58, 237, 0.12), 0px 2px 4px rgba(0, 0, 0, 0.06);
+  --elevation-3: 0px 4px 12px rgba(124, 58, 237, 0.15), 0px 2px 6px rgba(0, 0, 0, 0.08);
+  --elevation-4: 0px 6px 16px rgba(124, 58, 237, 0.18), 0px 3px 8px rgba(0, 0, 0, 0.10);
+  --elevation-5: 0px 8px 24px rgba(124, 58, 237, 0.20), 0px 4px 12px rgba(0, 0, 0, 0.12);
+  
+  --font-weight-medium: 500;
+  --font-weight-normal: 400;
+  
+  --sidebar: var(--md-sys-color-surface-container);
+  --sidebar-foreground: var(--md-sys-color-on-surface);
+  --sidebar-primary: var(--md-sys-color-primary);
+  --sidebar-primary-foreground: var(--md-sys-color-on-primary);
+  --sidebar-accent: var(--md-sys-color-surface-container-high);
+  --sidebar-accent-foreground: var(--md-sys-color-on-surface);
+  --sidebar-border: var(--md-sys-color-outline-variant);
+  --sidebar-ring: var(--md-sys-color-primary);
+}
+
+.dark {
+  /* Material Design 3 Dark Color System - Purple-Blue Gradient Theme */
+  --md-sys-color-primary: #A78BFA;
+  --md-sys-color-on-primary: #2E1065;
+  --md-sys-color-primary-container: #4C1D95;
+  --md-sys-color-on-primary-container: #DDD6FE;
+  
+  --md-sys-color-secondary: #22D3EE;
+  --md-sys-color-on-secondary: #083344;
+  --md-sys-color-secondary-container: #0E7490;
+  --md-sys-color-on-secondary-container: #A5F3FC;
+  
+  --md-sys-color-tertiary: #F472B6;
+  --md-sys-color-on-tertiary: #500724;
+  --md-sys-color-tertiary-container: #831843;
+  --md-sys-color-on-tertiary-container: #FBD5E9;
+  
+  --md-sys-color-error: #FB7185;
+  --md-sys-color-on-error: #4C0519;
+  --md-sys-color-error-container: #881337;
+  --md-sys-color-on-error-container: #FED7E2;
+  
+  --md-sys-color-background: linear-gradient(135deg, #0F172A 0%, #1E1B4B 50%, #1F1E2E 100%);
+  --md-sys-color-on-background: #F1F5F9;
+  
+  --md-sys-color-surface: #1E293B;
+  --md-sys-color-on-surface: #F1F5F9;
+  --md-sys-color-surface-variant: #334155;
+  --md-sys-color-on-surface-variant: #CBD5E1;
+  
+  --md-sys-color-outline: #475569;
+  --md-sys-color-outline-variant: #334155;
+  
+  --md-sys-color-surface-container-lowest: #0F172A;
+  --md-sys-color-surface-container-low: #1E293B;
+  --md-sys-color-surface-container: #293548;
+  --md-sys-color-surface-container-high: #334155;
+  --md-sys-color-surface-container-highest: #3F4B5F;
+  
+  /* Mapping to existing tokens */
+  --background: var(--md-sys-color-background);
+  --foreground: var(--md-sys-color-on-background);
+  --card: var(--md-sys-color-surface-container-low);
+  --card-foreground: var(--md-sys-color-on-surface);
+  --popover: var(--md-sys-color-surface-container);
+  --popover-foreground: var(--md-sys-color-on-surface);
+  --primary: var(--md-sys-color-primary);
+  --primary-foreground: var(--md-sys-color-on-primary);
+  --secondary: var(--md-sys-color-secondary-container);
+  --secondary-foreground: var(--md-sys-color-on-secondary-container);
+  --muted: var(--md-sys-color-surface-variant);
+  --muted-foreground: var(--md-sys-color-on-surface-variant);
+  --accent: var(--md-sys-color-secondary-container);
+  --accent-foreground: var(--md-sys-color-on-secondary-container);
+  --destructive: var(--md-sys-color-error);
+  --destructive-foreground: var(--md-sys-color-on-error);
+  --border: var(--md-sys-color-outline-variant);
+  --input: var(--md-sys-color-outline);
+  --input-background: var(--md-sys-color-surface-container-highest);
+  --switch-background: var(--md-sys-color-outline);
+  --ring: var(--md-sys-color-primary);
+  
+  --chart-1: oklch(0.488 0.243 264.376);
+  --chart-2: oklch(0.696 0.17 162.48);
+  --chart-3: oklch(0.769 0.188 70.08);
+  --chart-4: oklch(0.627 0.265 303.9);
+  --chart-5: oklch(0.645 0.246 16.439);
+  
+  --sidebar: var(--md-sys-color-surface-container);
+  --sidebar-foreground: var(--md-sys-color-on-surface);
+  --sidebar-primary: var(--md-sys-color-primary);
+  --sidebar-primary-foreground: var(--md-sys-color-on-primary);
+  --sidebar-accent: var(--md-sys-color-surface-container-high);
+  --sidebar-accent-foreground: var(--md-sys-color-on-surface);
+  --sidebar-border: var(--md-sys-color-outline-variant);
+  --sidebar-ring: var(--md-sys-color-primary);
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-input-background: var(--input-background);
+  --color-switch-background: var(--switch-background);
+  --color-ring: var(--ring);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --radius-sm: var(--radius-small);
+  --radius-md: var(--radius-medium);
+  --radius-lg: var(--radius-large);
+  --radius-xl: var(--radius-extra-large);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
+
+/**
+ * Base typography. This is not applied to elements which have an ancestor with a Tailwind text class.
+ */
+@layer base {
+  :where(:not(:has([class*=' text-']), :not(:has([class^='text-'])))) {
+    h1 {
+      font-size: var(--text-2xl);
+      font-weight: var(--font-weight-medium);
+      line-height: 1.5;
+    }
+
+    h2 {
+      font-size: var(--text-xl);
+      font-weight: var(--font-weight-medium);
+      line-height: 1.5;
+    }
+
+    h3 {
+      font-size: var(--text-lg);
+      font-weight: var(--font-weight-medium);
+      line-height: 1.5;
+    }
+
+    h4 {
+      font-size: var(--text-base);
+      font-weight: var(--font-weight-medium);
+      line-height: 1.5;
+    }
+
+    p {
+      font-size: var(--text-base);
+      font-weight: var(--font-weight-normal);
+      line-height: 1.5;
+    }
+
+    label {
+      font-size: var(--text-base);
+      font-weight: var(--font-weight-medium);
+      line-height: 1.5;
+    }
+
+    button {
+      font-size: var(--text-base);
+      font-weight: var(--font-weight-medium);
+      line-height: 1.5;
+    }
+
+    input {
+      font-size: var(--text-base);
+      font-weight: var(--font-weight-normal);
+      line-height: 1.5;
+    }
+  }
+}
+
+html {
+  font-size: var(--font-size);
+}
