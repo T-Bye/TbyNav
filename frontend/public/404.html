@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>404 Not Found </title>
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/icon?family=Material+Symbols+Outlined"
+    />
+    <style>
+      :root {
+        --md-sys-color-primary: #6750a4;
+        --md-sys-color-secondary: #03dac6;
+        --md-sys-color-background: #fdfcff;
+        --md-sys-color-surface: #ffffff;
+        --md-sys-color-on-surface: #1d1b20;
+        --md-sys-color-outline: #79747e;
+        --elevation-1: 0 1px 3px rgba(0, 0, 0, 0.12),
+          0 1px 2px rgba(0, 0, 0, 0.24);
+        --elevation-2: 0 3px 6px rgba(0, 0, 0, 0.16),
+          0 3px 6px rgba(0, 0, 0, 0.23);
+      }
+
+      body {
+        font-family: 'Roboto', sans-serif;
+        background-color: var(--md-sys-color-background);
+        color: var(--md-sys-color-on-surface);
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        min-height: 100vh;
+        margin: 0;
+        text-align: center;
+      }
+
+      h1 {
+        font-size: 10em;
+        font-weight: 700;
+        color: var(--md-sys-color-primary);
+        margin-bottom: 0;
+      }
+
+      h3 {
+        font-size: 2em;
+        color: var(--md-sys-color-outline);
+        margin-top: -20px;
+        font-weight: 500;
+        text-transform: uppercase;
+      }
+
+      /* 保留原动画与幽灵样式 */
+      .container {
+        position: relative;
+        width: 250px;
+        height: 250px;
+        margin-top: -40px;
+      }
+
+      .ghost,
+      .ghost-copy {
+        width: 50%;
+        height: 53%;
+        left: 25%;
+        top: 10%;
+        position: absolute;
+        border-radius: 50% 50% 0 0;
+        background: var(--md-sys-color-surface);
+        border: 2px solid var(--md-sys-color-outline);
+        border-bottom: none;
+        animation: float 2s ease-out infinite;
+        box-shadow: var(--elevation-1);
+      }
+
+      .ghost-copy {
+        z-index: 0;
+        opacity: 0.3;
+      }
+
+      .face {
+        position: absolute;
+        width: 100%;
+        height: 60%;
+        top: 20%;
+      }
+
+      .eye,
+      .eye-right {
+        position: absolute;
+        background: var(--md-sys-color-on-surface);
+        width: 13px;
+        height: 13px;
+        border-radius: 50%;
+        top: 40%;
+      }
+
+      .eye {
+        left: 25%;
+      }
+
+      .eye-right {
+        right: 25%;
+      }
+
+      .mouth {
+        position: absolute;
+        top: 50%;
+        left: 45%;
+        width: 10px;
+        height: 10px;
+        border: 3px solid;
+        border-radius: 50%;
+        border-color: transparent var(--md-sys-color-on-surface)
+          var(--md-sys-color-on-surface) transparent;
+        transform: rotate(45deg);
+      }
+
+      .one,
+      .two,
+      .three,
+      .four {
+        position: absolute;
+        background: var(--md-sys-color-surface);
+        top: 85%;
+        width: 25%;
+        height: 23%;
+        border: 2px solid var(--md-sys-color-outline);
+      }
+
+      .one {
+        border-radius: 0 0 100% 30%;
+        left: -1px;
+      }
+
+      .two {
+        left: 23%;
+        border-radius: 0 0 50% 50%;
+      }
+
+      .three {
+        left: 50%;
+        border-radius: 0 0 50% 50%;
+      }
+
+      .four {
+        left: 74.5%;
+        border-radius: 0 0 30% 100%;
+      }
+
+      .shadow {
+        position: absolute;
+        width: 30%;
+        height: 7%;
+        background: var(--md-sys-color-outline);
+        left: 35%;
+        top: 80%;
+        border-radius: 50%;
+        animation: scale 2s infinite;
+      }
+
+      @keyframes scale {
+        0% {
+          transform: scale(1);
+        }
+        50% {
+          transform: scale(1.1);
+        }
+        100% {
+          transform: scale(1);
+        }
+      }
+
+      @keyframes float {
+        50% {
+          transform: translateY(15px);
+        }
+      }
+
+      /* Material Search and Buttons */
+      .search {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        margin-top: 30px;
+        gap: 8px;
+      }
+
+      .search-bar {
+        padding: 14px;
+        width: 280px;
+        border: 2px solid var(--md-sys-color-outline);
+        border-radius: 28px;
+        font-size: 14px;
+        outline: none;
+        background: var(--md-sys-color-surface);
+        transition: 0.3s;
+      }
+
+      .search-bar:focus {
+        border-color: var(--md-sys-color-primary);
+        box-shadow: 0 0 8px rgba(103, 80, 164, 0.5);
+      }
+
+      .search-btn {
+        background-color: var(--md-sys-color-primary);
+        border: none;
+        color: white;
+        border-radius: 50%;
+        width: 50px;
+        height: 50px;
+        cursor: pointer;
+        transition: 0.3s ease;
+      }
+
+      .search-btn:hover {
+        background-color: var(--md-sys-color-secondary);
+        color: var(--md-sys-color-on-surface);
+      }
+
+      .buttons {
+        display: flex;
+        justify-content: center;
+        margin-top: 20px;
+        gap: 16px;
+      }
+
+      .btn {
+        background-color: var(--md-sys-color-primary);
+        color: #fff;
+        padding: 12px 24px;
+        border: none;
+        border-radius: 24px;
+        font-weight: 500;
+        cursor: pointer;
+        box-shadow: var(--elevation-1);
+        transition: all 0.3s ease;
+      }
+
+      .btn:hover {
+        background-color: var(--md-sys-color-secondary);
+        color: var(--md-sys-color-on-surface);
+        transform: translateY(-2px);
+      }
+
+      footer {
+        margin-top: 40px;
+        font-size: 0.9em;
+        color: var(--md-sys-color-outline);
+        letter-spacing: 2px;
+      }
+
+      footer a {
+        color: var(--md-sys-color-primary);
+        text-decoration: none;
+      }
+
+      footer a:hover {
+        text-decoration: underline;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="top">
+      <h1>404</h1>
+      <h3>页面未找到</h3>
+    </div>
+    <div class="container">
+      <div class="ghost-copy">
+        <div class="one"></div>
+        <div class="two"></div>
+        <div class="three"></div>
+        <div class="four"></div>
+      </div>
+      <div class="ghost">
+        <div class="face">
+          <div class="eye"></div>
+          <div class="eye-right"></div>
+          <div class="mouth"></div>
+        </div>
+      </div>
+      <div class="shadow"></div>
+    </div>
+    <div class="bottom">
+      <form class="search" action="https://www.google.com/search" method="get">
+        <input
+          type="text"
+          class="search-bar"
+          placeholder="搜索内容..."
+          name="q"
+        />
+        <button type="submit" class="search-btn">
+          <span class="material-symbols-outlined">search</span>
+        </button>
+      </form>
+      <div class="buttons">
+        <button class="btn" onclick="window.history.back()">返回</button>
+        <a href="/">
+          <button class="btn">主页</button>
+        </a>
+      </div>
+      <footer>
+        <p>👻 似乎这页被幽灵带走了...</p>
+      </footer>
+    </div>
+  </body>
+</html>
